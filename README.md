@@ -15,3 +15,4 @@ Python, Pandas, Matplotlib, NumPy, Scikit-learn, Google Colab
 ## How to Run
 1. Open Student_Performance_Analysis.ipynb in Google Colab or Jupyter.
 2. Click Runtime > Run all.
+\n## Author\nMuhammad Faizan Jamshed
