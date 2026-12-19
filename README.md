@@ -17,4 +17,4 @@ Python, Pandas, Matplotlib, NumPy, Scikit-learn, Google Colab
 2. Click Runtime > Run all.
 
 ## Author
-Muhammad Faizan Jamshed (ID: 19036) - Section G
+Muhammad Faizan Jamshed 
